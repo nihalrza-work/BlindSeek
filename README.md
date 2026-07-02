@@ -32,8 +32,7 @@ Get BLINDSEEK running on your local development machine in moments.
 Clone the repository and compile the utility in editable developer mode so your changes are updated in real-time:
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/BlindSeek.git](https://github.com/YOUR_USERNAME/BlindSeek.git)
-cd BlindSeek
+git clone [https://github.com/nihalrza-work/BlindSeek.git]
 pip install -e .
 ```
 
@@ -44,7 +43,7 @@ pip install -e .
 Once installed, fire the engine globally across your system using the native `blindseek` CLI command:
 
 ```bash
-blindseek -u "[http://example.com/page.php?id=1](http://example.com/page.php?id=1)"
+blindseek -u "[http://example.com/page.php?id=1]"
 ```
 
 ### Command Flags
