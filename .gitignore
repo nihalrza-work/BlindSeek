@@ -1,0 +1,14 @@
+# Python System Trash
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Package Meta Data
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual Environments
+venv/
+env/
