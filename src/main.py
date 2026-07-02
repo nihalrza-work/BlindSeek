@@ -10,7 +10,8 @@ def print_banner():
 ██╔══██╗██║     ██║██║╚██╗██║██║  ██║╚════██║██╔══╝  ██╔══╝  ██╔═██╗ 
 ██████╔╝███████╗██║██║ ╚████║██████╔╝███████║███████╗███████╗██║  ██╗
 ╚═════╝ ╚══════╝╚═╝╚═╝  ╚═══╝╚═════╝ ╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝
-Automated SQLi Database Fingerprinting & Behavioral Analysis Engine """
+Automated SQLi Database Fingerprinting & Behavioral Analysis Engine 
+Current Version: v1.0.0 (Beta) """
     print(banner)
 
 def main():
@@ -22,6 +23,7 @@ def main():
     parser = argparse.ArgumentParser(description="BlindSeek SQLi Fingerprinting")
     parser.add_argument("-u", "--url", required=True, help="Target URL")
     args = parser.parse_args()
+    print("")
 
     # 3. HTTP Request Logic
     print(f"[*] Targeting: {args.url}")
@@ -30,6 +32,7 @@ def main():
         # We use a custom header to look like a real browser
         headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
         response = requests.get(args.url, headers=headers, timeout=10)
+        
         
         print(f"[+] Connection successful! Status code: {response.status_code}")
         print(f"[+] Response size: {len(response.content)} bytes")
