@@ -11,7 +11,11 @@ def print_banner():
 ██████╔╝███████╗██║██║ ╚████║██████╔╝███████║███████╗███████╗██║  ██╗
 ╚═════╝ ╚══════╝╚═╝╚═╝  ╚═══╝╚═════╝ ╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝
 Automated SQLi Database Fingerprinting & Behavioral Analysis Engine 
-Current Version: v1.0.0 (Beta) """
+Current Version: v1.0.0 (Beta) 
+
+Author: Nihal Raza
+Github: https://github.com/nihalrza-work
+Linkedin: https://www.linkedin.com/in/nihalrza/"""
     print(banner)
 
 def main():
